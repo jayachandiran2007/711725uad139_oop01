@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:15:55Z",
+  "generated_at": "2026-12-17T08:18:59Z",
   "installation_id": "76f4f349-4c10-4b0d-8d20-eabb9d735b53",
   "integrity_flags": [],
-  "log_head_hash": "460c5ed9180eb34d5b605908d2a3978d6195b989ef4911a2b54d35fa2f17f261",
-  "log_head_seq": 34,
-  "previous_commit": "7183485af88978a60ded7eb922a755c67f2b510e",
-  "previous_snapshot_hash": "6602536f355d235f87aacede7c5e5d3e91a06a91552c7c9f3eb756e6df041f10",
+  "log_head_hash": "5fb2e737a69822c64913e3971042a027a7b3172e6dd33f89ccfad61b112aaf2e",
+  "log_head_seq": 44,
+  "previous_commit": "26483c119c9c84e47bac9ec2601c5756a985fa3c",
+  "previous_snapshot_hash": "aca3327c51d2df58037cab03bc4dcf40d2550992e1ba819e3221656594700d99",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7160d059-277b-4a73-afaa-8b7c013a3b8d",
+  "snapshot_id": "76790d13-fb6b-4f95-bb28-5f4f6d7b8960",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T08:09:34Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T08:16:16Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -238,7 +242,7 @@
           },
           {
             "activity_id": "m2-predict-class-attr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -293,7 +297,10 @@
         ],
         "activities_passed": 11,
         "activities_total": 14,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m2-encapsulation"
       },
       {
@@ -701,7 +708,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 159
+    "xp_total": 161
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
