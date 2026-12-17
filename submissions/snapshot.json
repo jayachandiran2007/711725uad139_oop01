@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:23:28Z",
+  "generated_at": "2026-12-17T09:24:47Z",
   "installation_id": "76f4f349-4c10-4b0d-8d20-eabb9d735b53",
   "integrity_flags": [],
-  "log_head_hash": "fa0f6680fa402917c812aae7fdf18386bd4985678b17e530ee1ae8ce1c924cb4",
-  "log_head_seq": 119,
-  "previous_commit": "19357b8cce566eea8d54884f800299ae6d3f4352",
-  "previous_snapshot_hash": "3469ba3f644b7e95290a98714e0d4227d9916611d976d7462408168b316f69ee",
+  "log_head_hash": "8c60bba1f2d1e3eab1390690ef1e72ad91db63739598d262f997b07fc8b7f25d",
+  "log_head_seq": 121,
+  "previous_commit": "3f0067fed134a8ea2c00f3aa25e0fd468d1a4c48",
+  "previous_snapshot_hash": "2fbd450d55757687165f9c1b9eeedf0e4e50421bb4c3f19469691b17afec83e8",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "88f19594-de4f-421c-a63d-9ce2ceee2529",
+  "snapshot_id": "6dd88253-0592-46cf-a81a-f104323f9c5e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -805,9 +805,12 @@
           },
           {
             "activity_id": "m6-predict-slots",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-registry",
@@ -817,9 +820,12 @@
           },
           {
             "activity_id": "m6-strategy",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-traffic",
@@ -840,13 +846,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 9,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 442
+    "xp_total": 452
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -870,6 +876,7 @@
     "work/m5-dunder-methods/m5-vector.py",
     "work/m6-advanced/m6-bank-errors.py",
     "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-strategy.py",
     "work/m6-advanced/m6-traffic.py",
     "work/m6-advanced/m6-version.py"
   ]
